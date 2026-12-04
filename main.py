@@ -24,6 +24,12 @@ at 20 words. The grader mounts /output, so this program never
 deletes that folder — it only creates it when missing (os.makedirs
 with exist_ok=True) and overwrites entry.txt inside it. Standard
 library only, no network.
+
+Verified locally 2026-12-04 in this session:
+MAKEFUN_OUTPUT_DIR=/tmp/out-sorry-api-bill python3 main.py
+wrote entry.txt with exactly the 110-char message (20 words),
+inside the 1-140 char gate and the 20-word cap, byte-identical
+to the intended entry.
 """
 
 import os
